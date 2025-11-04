@@ -1,0 +1,37 @@
+name: airship_flutter
+description: AirShip Flutter SDK - Ship updates through the air. Auto-update solution for Flutter apps.
+version: 1.0.0
+homepage: https://airship.dev
+repository: https://github.com/yourusername/airship
+issue_tracker: https://github.com/yourusername/airship/issues
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+  path_provider: ^2.1.1
+  shared_preferences: ^2.2.2
+  crypto: ^3.0.3
+  archive: ^3.4.9
+  dio: ^5.4.0
+  package_info_plus: ^5.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  mockito: ^5.4.4
+  build_runner: ^2.4.7
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: dev.airship.airship_flutter
+        pluginClass: AirshipFlutterPlugin
+      ios:
+        pluginClass: AirshipFlutterPlugin

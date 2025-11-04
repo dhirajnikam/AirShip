@@ -1,0 +1,77 @@
+# AirShip - Global .gitignore
+
+# Dart / Flutter
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+build/
+*.g.dart
+*.freezed.dart
+
+# Flutter/Dart specific
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+*.lock
+pubspec.lock
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Node.js / Backend
+node_modules/
+npm-debug.log
+yarn-error.log
+.pnpm-debug.log
+dist/
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Build artifacts
+*.apk
+*.ipa
+*.aab
+*.dSYM.zip
+*.dSYM
+
+# Coverage
+coverage/
+*.lcov
+.nyc_output/
+
+# Temp files
+tmp/
+temp/
+*.tmp
+
+# OS
+Thumbs.db
+.DS_Store
+
+# AirShip specific
+.airship/
+airship-config.yaml
+*.airship
+uploads/
+artifacts/
+
+# Secrets
+*.pem
+*.key
+secrets/

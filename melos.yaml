@@ -1,0 +1,48 @@
+name: airship
+repository: https://github.com/yourusername/airship
+
+packages:
+  - packages/**
+
+command:
+  version:
+    linkToCommits: true
+    workspaceChangelog: true
+
+  bootstrap:
+    runPubGetInParallel: true
+
+  clean:
+    hooks:
+      post: melos exec -- "rm -rf build"
+
+scripts:
+  analyze:
+    run: melos exec -- "dart analyze ."
+    description: Run Dart analyzer in all packages
+
+  format:
+    run: melos exec -- "dart format ."
+    description: Format all Dart code
+
+  test:
+    run: melos exec -- "flutter test"
+    description: Run tests in all packages
+    packageFilters:
+      dirExists: test
+
+  test:cli:
+    run: cd packages/airship_cli && dart test
+    description: Run CLI tests
+
+  test:sdk:
+    run: cd packages/airship_flutter && flutter test
+    description: Run SDK tests
+
+  build:cli:
+    run: cd packages/airship_cli && dart compile exe bin/airship.dart -o airship
+    description: Build CLI executable
+
+  docs:
+    run: melos exec -- "dart doc ."
+    description: Generate documentation
